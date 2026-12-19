@@ -1,7 +1,7 @@
 {
   "metadata": {
     "measured_at_utc": "2026-10-31T18:25:42.683672+00:00",
-    "git_revision": "845766e554124a58bc7e6802999b0abba2d4d795",
+    "git_revision": "fd39b8da61b8992d0414df5fbf8e60f1b37ab696",
     "working_tree_dirty": false,
     "source_sha256": {
       "Cargo.lock": "ee142b7c92ad05c51ffbbde1b83d883c45dff2ed268b44d0aec628e7abc9e31b",

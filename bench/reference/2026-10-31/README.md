@@ -1,6 +1,6 @@
 # Recorded local reference run
 
-Measured on 2026-10-31 UTC from clean source commit `845766e554124a58bc7e6802999b0abba2d4d795`.
+Measured on 2026-10-31 UTC from clean source commit `fd39b8da61b8992d0414df5fbf8e60f1b37ab696`.
 
 `summary.json` contains machine/toolchain settings, source checksums, exact commands, per-run latency/throughput/error counts, origin counters, CPU seconds, and RSS observations. `summary.csv` is the latency/origin-count projection. Each `*.samples.json.gz` retains every request latency and outcome. All summaries were independently recalculated from these compressed samples before publication. No logs or build binaries are included.
 

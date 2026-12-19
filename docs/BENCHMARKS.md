@@ -26,7 +26,7 @@ Origin counts come from the fixture's data-request counter before/after measurem
 
 ## Reference results
 
-Measured **2026-10-31 UTC**, from clean source `845766e554124a58bc7e6802999b0abba2d4d795`. Machine: AMD Ryzen 7 4800H, 16 logical/affinity CPUs, Linux 7.2.11 Arch, glibc 2.44, Rust 1.99.1, Python 3.14.8. Payload 4096 bytes; origin delay 200 ms. This was a shared local environment, not dedicated benchmark hardware.
+Measured **2026-10-31 UTC**, from clean source `fd39b8da61b8992d0414df5fbf8e60f1b37ab696`. Machine: AMD Ryzen 7 4800H, 16 logical/affinity CPUs, Linux 7.2.11 Arch, glibc 2.44, Rust 1.99.1, Python 3.14.8. Payload 4096 bytes; origin delay 200 ms. This was a shared local environment, not dedicated benchmark hardware.
 
 All three runs of all four modes passed payload, error-count, origin-count, and cache/coalescing checks. The table reports medians of the three run-level values; it is not a pooled percentile. RSS is the maximum recorded proxy peak across the three cases, including process startup and warmup.
 
